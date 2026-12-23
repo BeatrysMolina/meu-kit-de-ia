@@ -61,6 +61,8 @@ _Pedi um resumo das demandas da semana, visando melhor organização de gestão 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
+Quero ajuda para escrever um e-mail.
+
 CONTEXTO
 Estou escrevendo para [público].
 
