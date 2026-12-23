@@ -61,12 +61,44 @@ _Pedi um resumo das demandas da semana, visando melhor organização de gestão 
 _Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+CONTEXTO
+Estou escrevendo para [público].
+
+INSTRUÇÃO
+Ajude a [escrever / escrever de forma pragmática e didatica] o conteúdo abaixo.
+
+OBJETIVO
+Quero que a pessoa entenda [resultado desejado].
+
+FORMATO
+Entregue em formato de e-mail, com tom profissional e didático.
+
+CONTEÚDO BASE
+[cole aqui suas ideias, fatos ou rascunho]```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+Quero chegar preparado para reunião de alinhamento.
+
+OBJETIVO
+Com base no e-mail abaixo peço que me ajude a definir pontos de atenção, demandas e responsáveis, além de pontos importantes que devo questionar na reunião.
+
+CONTEXTO
+[O que a IA precisa saber sobre a reunião ou o projeto?]
+
+RECURSOS
+Utilize o  e-mail com assunto [assunto do e-mail base].
+
+LIMITES
+Não pode criar ou enviar e-mail ou mensagem sem aprovação.
+
+Organize a entrega em:
+1. contexto;
+2. pauta;
+3. pontos de atenção;
+4. dúvidas;
+5. próximos passos.
+
+Antes de executar ações externas, peça minha aprovação.```
 
 ### Minha Delegação
 
