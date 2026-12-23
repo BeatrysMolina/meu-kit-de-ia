@@ -54,7 +54,7 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+_Pedi um resumo das demandas da semana, visando melhor organização de gestão de tempo entre demandas e reuniões._
 
 ### Meus Atalhos
 
@@ -71,17 +71,102 @@ Cole aqui o seu segundo atalho, já adaptado.
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+Tarefa:
+1.  Relação de demandas (tarefas google) para que eu possa organizar minha semana.
+2.  Enviar toda segunda-feira as 07h da manhã para apenas meu e-mail pessoal (beatrys.molina@telemont.com.br)
+
+Objetivo: o que precisa estar resolvido depois que a IA processar suas tarefas?
+1.  Priorizar o que é urgente vs. Importante, as tarefas tem na frente do título a numeração (1, 2, 3 ou 4) fazendo referência ao quadrante de Eisenhower
+2.  Detectar tarefas atrasadas, duplicadas ou vagas
+3.  Definição de tempo das tarefas, as tarefas tem no campo de detalhe a descrição da demanda e tempo estimado para execução, caso não tenha, pode estimar o tempo de execução, desde que venha rotulada como estimativa para eu validar
+4.  Quebrar tarefas grandes em próximos passos, é com base no tempo de execução para caber nos tempos livres da semana e conciliação com as outras tarefas
+
+Contexto: como estão suas listas no Google Tasks e sua semana real?
+1.  O recorte da semana é sempre de segunda a sexta (não trabalho em feriados nacionais ou regional de Campinas-SP, procurar essa informação na internet, em sites confiáveis, valide comigo as datas sempre no primeiro dia útil do mês os feriados para aquele mês) trabalho das 07h às 16h36min, mas o tempo que quero que planeje as atividades é das 08h à 15h30min, pausa de 1h12min no almoço (horário flexível, mas mantenha essa pausa com início as 12h
+2.  Tudo fica em uma única lista, com tarefas reais e somente sobre trabalho
+3.  Alguns itens têm prazo fixo e outros não, as tarefas sem prazo são demandas reais que precisamos fazer, mas só entram se estiver "sobrando tempo", podemos ir fazendo aos poucos, não compete com as atrasadas ou com data já estipulada
+4.  Preciso conciliar tarefas com reuniões, o tempo, use como base o que escrevi nos objetivos, onde colocarei o tempo para cada atividade, mas quero reservar um tempo (5min-10min) de descanso a cada 1h
+
+
+Recursos: de onde a IA vai puxar as informações?
+1.  IA terá acesso direto ao Google Tasks, cruzar também com Google Agenda e horários ocupados, usar e-mails como apoio
+2.  Caso a informação esteja diferente, entre e-mail e a tarefa, anotar como observação para que eu possa verificar, sempre olhar os e-mails da caixa de entrada apenas, por enquanto, não consultar pastas de arquivos
+3.  Seguir regras minhas (período da manhã, começo do dia, priorize tarefas que o título contenha a palavra “relatório” ou “analise” ou “analisar”, as metas estão vinculadas diretamente aos prazos das tarefas)
+
+Limites: o que a IA não pode fazer nem supor?
+1.  Só propor — não criar, editar nem concluir tarefas
+2.  Nunca excluir ou arquivar itens sem aprovação
+3.  Não mudar datas de vencimento por conta própria
+4.  Sinalizar como dúvida o que estiver vago (não adivinhar)
+5.  Vínculo com texto original, quero que mencione o título exato da tarefa para que eu posso validar
+6.  Definir um rótulo ou seção separada para tudo que estiver vago ou sem contexto
+7.  Proibido que "aperte" o plano além das horas livres e obrigá-la a mover o excedente para uma fila explícita de espera
+
+Critério de sucesso: como saber que a delegação funcionou?
+1.  Formato fácil de ler rapidamente (lista por dia ou tabela), só as colunas que você realmente usa para decidir (ex.: tarefa original, tipo/prioridade, próximo passo, duração estimada, dia sugerido, motivo/dúvida).
+2.  Explica o motivo da prioridade e o que ficou de fora
+3.  Cabe de fato nas horas livres da minha semana
+4.  Nenhuma tarefa original sumiu ou perdeu sentido
+5.  Prova de zero perda, realizar uma conciliação simples no final (ex.: total de tarefas lidas no Tasks batendo com a soma de planejadas + estacionadas + marcadas para revisão).
+6.  Prova de capacidade: a cada dia mostre horas livres consideradas versus horas alocadas.
+
 ```
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+<img width="733" height="464" alt="image" src="https://github.com/user-attachments/assets/6e2ca1e2-eccd-4908-8f79-80233da13e3f" />
+
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+```text
+Oi Beatrys,
+
+Segue o TESTE da sua rotina "Organizacao semanal de demandas" (recorte de segunda 28/12/2026 a sexta 01/01/2027, considerando quarta 23/12/2026).
+
+OBSERVACOES IMPORTANTES:
+- Google Tasks: leitura em modo somente proposta (sem criar, editar, concluir, arquivar ou excluir itens).
+- Google Calendar: sem eventos listados entre 23/12/2026 e 01/01/2027 na agenda de trabalho (validar reunioes externas ou bloqueios nao sincronizados).
+- Caixa de entrada (Gmail): apenas cabecalhos/snippets recentes (sem abrir pastas de arquivos).
+
+ALERTAS DO TOPO
+- Feriado nacional: Sexta-feira, 01/01/2027 (Confraternizacao Universal) — sem planejamento.
+- Validacao mensal (1o dia util): conferir feriados nacionais e regionais de Campinas-SP para janeiro/2027.
+- Prioridade matinal ("relatorio", "analise", "analisar"): ha "2 - Relatorio de Requisicao" (terca e sexta); nao ha tarefa aberta com "analise"/"analisar" no Tasks.
+
+PROPOSTA POR DIA (JANELA BASE 08H00 AS 15H30, ALMOCO 1H12 AS 12H, PAUSAS DE 5-10 MIN/H; DURACOES ESTIMADAS PARA VALIDACAO)
+- Segunda (28/12/2026) | Horas livres: 5h38 (est.) | Alocadas: 2h30 (est.)
+* 2 - Ativacao Admissao da Semana (recorrente, 1h est.)
+* 2 - Validacao hierarquia (recorrente, 1h est.)
+* Alinhamento Mudanca de Layout (atrasada desde 23/11/2026, 0h30 est.)
+- Terca (29/12/2026) | Horas livres: 5h38 (est.) | Alocadas: 1h30 (est.)
+* 2 - Relatorio de Requisicao (recorrente/manha, 1h est.)
+* 2 - Validacao hierarquia (0h30 est. — checar recorrencia)
+- Quarta (30/12/2026) | Horas livres: 5h38 (est.) | Alocadas: 0h00
+* Sem tarefa datada/recorrente no recorte; espaco livre para validar itens em aberto.
+- Quinta (31/12/2026) | Horas livres: 5h38 (est.) | Alocadas: 1h30 (est.)
+* 2 - Validacao hierarquia (recorrente, 1h est.)
+* 1 - Fechamento parceira (ultima segunda do mes — atencao: deslocada/atrasada em relacao a regra mensal, 0h30 est.)
+- Sexta (01/01/2027) | Feriado nacional — sem planejamento.
+
+SECAO SEPARADA: ITENS VAGOS / SEM CONTEXTO
+- Chamado de correcao do saldo - estoque (sem prazo e sem numero de chamado/criterio de fechamento)
+- 3 - Calendario Waldemar (tem quadrante 3, sem objetivo/prazo explicito)
+- 4 - Fluxograma compra Waldemar (tem quadrante 4, sem escopo ou prazo)
+- Alinhamento Mudanca de Layout (atrasada desde 23/11/2026, sem proximo passo registrado)
+
+FILA EXPLICITA DE ESPERA (SEM PRAZO — SO POR SOBRA DE TEMPO)
+- Chamado de correcao do saldo - estoque
+- 3 - Calendario Waldemar
+- 4 - Fluxograma compra Waldemar
+
+CONCILIACAO (PROVA DE ZERO PERDA)
+- Tarefas abertas lidas no Google Tasks: 7
+- Distribuicao: 4 com recorte/atraso na semana (considerando recorrencias) + 3 sem prazo na fila de espera/revisao.
+
+Abs,
+```
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+_Facilitou a minha dinâmica de validação e organização das demandas da semana, agora já vem consolidado numa única fonte, onde posso olhar e validar, não há necessidade de ficar olhando a Agenda e as Tasks para poder priorizar e organizar as demandas nas lacunas, ganhei cerca de 1h no começo da semana ao delegar essa atividade._
