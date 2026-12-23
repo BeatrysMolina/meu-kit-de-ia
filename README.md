@@ -74,7 +74,8 @@ FORMATO
 Entregue em formato de e-mail, com tom profissional e didático.
 
 CONTEÚDO BASE
-[cole aqui suas ideias, fatos ou rascunho]```
+[cole aqui suas ideias, fatos ou rascunho]
+```
 
 ```text
 Quero chegar preparado para reunião de alinhamento.
@@ -98,7 +99,8 @@ Organize a entrega em:
 4. dúvidas;
 5. próximos passos.
 
-Antes de executar ações externas, peça minha aprovação.```
+Antes de executar ações externas, peça minha aprovação.
+```
 
 ### Minha Delegação
 
